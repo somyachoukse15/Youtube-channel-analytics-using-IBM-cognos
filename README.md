@@ -125,9 +125,9 @@ https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2
 📊 YouTube Channel Analytics
 
 👥 Project Team:-
-Somya Choukse
-Atharv Vyas	
-Pratham Bhagwat
+Somya Choukse,
+Atharv Vyas	,
+Pratham Bhagwat,
 Vani Ghumnar	
 
 🚀 Conclusion
@@ -146,9 +146,10 @@ Analytics Tool: IBM Cognos Analytics
 
 Team leader:-
 Somya Choukse
+
 Team Member:-
-Atharv Vyas	
-Pratham Bhagwat	
+Atharv Vyas	,
+Pratham Bhagwat	,
 Vani Ghumnar	
 
 🚀 Conclusion
