@@ -121,10 +121,10 @@ Subscribers Gained	2,479
 Explore the interactive YouTube Channel Analytics dashboard created using IBM Cognos Analytics.
 
 👉 Click Here to View Dashboard:-
+https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2Fatharv%2Byt&action=view&mode=dashboard&nav_filter=true
 📊 YouTube Channel Analytics
 
-👥 Project Team
-Team member:-
+👥 Project Team:-
 Somya Choukse
 Atharv Vyas	
 Pratham Bhagwat
