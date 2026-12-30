@@ -1,165 +1,73 @@
-📊 YouTube Channel Analytics
+# YouTube Channel Analytics — IBM Cognos
 
-📌 Project Description
+A team data-visualization project built with **IBM Cognos Analytics** in an IBM Cloud environment. The dashboard brings channel-performance metrics and video-level information together to support exploration of audience engagement and content performance.
 
-YouTube Channel Analytics is a data visualization project developed using IBM Cognos Analytics and IBM Cloud.
+## Project goals
 
-The project focuses on analyzing YouTube channel performance through an interactive dashboard. It helps understand views, likes, watch hours, subscriber growth, audience location, and video performance.
+- Monitor views, likes, watch hours and subscribers gained.
+- Explore monthly view trends.
+- Review audience distribution by location.
+- Compare performance across content categories.
+- Identify highly viewed videos and inspect video-level metrics.
 
-🎯 Project Objectives
+## Tools
 
-* Analyze overall YouTube channel performance.
-* Track total views, likes, and watch hours.
-* Monitor subscriber growth over time.
-* Understand audience distribution across different locations.
-* Compare views across different content categories.
-* Identify the top 10 most-viewed videos.
+- IBM Cognos Analytics — dashboards, visualizations, filters and reports
+- IBM Cloud — project environment
+- Data visualization — KPI summaries, charts, maps and tables
 
-🛠️ Tools and Technologies Used
+## Dashboard components
 
-* IBM Cloud: Cloud platform used for the project environment.
-* IBM Cognos Analytics: Used to create interactive dashboards, charts, filters, and reports.
-* Data Visualization: Used to represent channel performance through graphs, charts, and maps.
+1. KPI summary for views, likes, watch hours and subscribers gained
+2. Monthly views trend
+3. Audience distribution map
+4. Views by content category
+5. Top 10 videos by views
+6. Video details table
+7. Month filter for exploring a selected period
 
-📈 Dashboard Features
+## Reported project metrics
 
-1. Total Views: Displays the total number of video views.
-2. Total Likes: Shows the total likes received.
-3. Watch Hours: Displays total watch time.
-4. Subscribers Gained: Tracks subscriber growth.
-5. Monthly Views Growth: Shows changes in views across months.
-6. Audience Distribution: Displays the geographical distribution of viewers.
-7. Views by Category: Compares different content categories using a pie chart.
-8. Top 10 Videos: Displays the videos with the highest views.
-9. Video Details Table: Shows video titles, views, likes, and comments.
-10. Month Filter: Allows users to analyze data for a selected month.
+The dashboard project README recorded the following values from the dataset used for the project:
 
-📊 Key Performance Indicators (KPIs)
+| Metric | Reported value |
+|---|---:|
+| Total views | 867,655 |
+| Total likes | 83,536 |
+| Total watch hours | 57,554.8 |
+| Subscribers gained | 2,479 |
 
-Performance Metric	Value
-Total Views	867,655
-Total Likes	83,536
-Total Watch Hours	57,554.8
-Subscribers Gained	2,479
+These are project dataset values, not claims about a live YouTube channel.
 
-⚙️ Project Workflow
+## Workflow
 
-1. Collect YouTube channel metrics.
-2. Arrange and prepare the data for analysis.
-3. Create charts and visualizations using IBM Cognos Analytics.
-4. Build an interactive dashboard.
-5. Analyze channel performance and growth patterns.
+1. Collect and organize the supplied YouTube channel dataset.
+2. Prepare the data for analysis.
+3. Build visualizations and KPI summaries in IBM Cognos Analytics.
+4. Assemble the dashboard with filters and supporting detail views.
+5. Explore trends and compare content performance.
 
-💡 Benefits of the Project
+## View the dashboard
 
-* Makes YouTube data easy to understand.
-* Helps identify popular videos and content categories.
-* Provides insights into audience engagement.
-* Helps compare monthly channel performance.
-* Supports better content planning and decision-making.
+[Open the IBM Cognos dashboard](https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2Fatharv%2Byt&action=view&mode=dashboard&nav_filter=true)
 
-📌 Project Description
+Dashboard access may depend on IBM Cognos account permissions.
 
-YouTube Channel Analytics is a data visualization project developed using IBM Cognos Analytics and IBM Cloud.
+## Team
 
-The project focuses on analyzing YouTube channel performance through an interactive dashboard. It helps understand views, likes, watch hours, subscriber growth, audience location, and video performance.
+- Somya Choukse — Team Lead
+- Atharv Vyas
+- Pratham Bhagwat
+- Vani Ghumnar
 
-🎯 Project Objectives
+## What this project demonstrates
 
-* Analyze overall YouTube channel performance.
-* Track total views, likes, and watch hours.
-* Monitor subscriber growth over time.
-* Understand audience distribution across different locations.
-* Compare views across different content categories.
-* Identify the top 10 most-viewed videos.
+- Working with a business-intelligence platform
+- Presenting key performance indicators
+- Selecting charts for categorical, time-series and geographic data
+- Building an interactive dashboard for data exploration
+- Communicating findings through visual summaries
 
-🛠️ Tools and Technologies Used
+---
 
-* IBM Cloud: Cloud platform used for the project environment.
-* IBM Cognos Analytics: Used to create interactive dashboards, charts, filters, and reports.
-* Data Visualization: Used to represent channel performance through graphs, charts, and maps.
-
-📈 Dashboard Features
-
-1. Total Views: Displays the total number of video views.
-2. Total Likes: Shows the total likes received.
-3. Watch Hours: Displays total watch time.
-4. Subscribers Gained: Tracks subscriber growth.
-5. Monthly Views Growth: Shows changes in views across months.
-6. Audience Distribution: Displays the geographical distribution of viewers.
-7. Views by Category: Compares different content categories using a pie chart.
-8. Top 10 Videos: Displays the videos with the highest views.
-9. Video Details Table: Shows video titles, views, likes, and comments.
-10. Month Filter: Allows users to analyze data for a selected month.
-
-📊 Key Performance Indicators (KPIs)
-
-Performance Metric	Value
-Total Views	867,655
-Total Likes	83,536
-Total Watch Hours	57,554.8
-Subscribers Gained	2,479
-
-⚙️ Project Workflow
-
-1. Collect YouTube channel metrics.
-2. Arrange and prepare the data for analysis.
-3. Create charts and visualizations using IBM Cognos Analytics.
-4. Build an interactive dashboard.
-5. Analyze channel performance and growth patterns.
-
-💡 Benefits of the Project
-
-* Makes YouTube data easy to understand.
-* Helps identify popular videos and content categories.
-* Provides insights into audience engagement.
-* Helps compare monthly channel performance.
-* Supports better content planning and decision-making.
-
-* 🔗 Live Dashboard
-
-Explore the interactive YouTube Channel Analytics dashboard created using IBM Cognos Analytics.
-
-👉 Click Here to View Dashboard:-
-https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2Fatharv%2Byt&action=view&mode=dashboard&nav_filter=true
-📊 YouTube Channel Analytics
-
-👥 Project Team:-
-Somya Choukse,
-Atharv Vyas	,
-Pratham Bhagwat,
-Vani Ghumnar	
-
-🚀 Conclusion
-
-The YouTube Channel Analytics project provides an interactive way to monitor and analyze YouTube channel performance. Using IBM Cognos Analytics, we created a dashboard that combines important performance indicators, charts, maps, and tables in one place.
-
-This project helps users understand audience engagement, identify growth patterns, and make data-driven decisions for better content planning.
-
-⸻
-
-Project Name: YouTube Channel Analytics
-Platform: IBM Cloud
-Analytics Tool: IBM Cognos Analytics
-
-👥 Project Team
-
-Team leader:-
-Somya Choukse
-
-Team Member:-
-Atharv Vyas	,
-Pratham Bhagwat	,
-Vani Ghumnar	
-
-🚀 Conclusion
-
-The YouTube Channel Analytics project provides an interactive way to monitor and analyze YouTube channel performance. Using IBM Cognos Analytics, we created a dashboard that combines important performance indicators, charts, maps, and tables in one place.
-
-This project helps users understand audience engagement, identify growth patterns, and make data-driven decisions for better content planning.
-
-⸻
-
-Project Name: YouTube Channel Analytics
-Platform: IBM Cloud
-Analytics Tool: IBM Cognos Analytics
+This was a collaborative academic project. The repository documents the dashboard and its workflow; the original dataset and dashboard workspace may require separate access.
